@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "generatedAtIso": "2026-12-26T01:28:47Z",
+  "catalogVersion": 1,
+  "campaigns": [
+    {
+      "promoId": "welcome_2026_combo",
+      "codeHash": "2c16c8dca86d8a91068770f95720d3d331b059cc4e20f737f7bab1981a063614",
+      "titleTr": "EnPro Hoş Geldin Paketi",
+      "descriptionTr": "3 gün ücretsiz Pro erişimi, +250 EP, +2 Can ve +1 Seri Dondurucu hediyesi.",
+      "rewardType": "COMBO",
+      "proDays": 3,
+      "epAmount": 250,
+      "heartsAmount": 2,
+      "streakFreezeAmount": 1,
+      "validFromEpochMs": 1767225600000,
+      "validUntilEpochMs": 1830297599000
+    },
+    {
+      "promoId": "community_ep_boost",
+      "codeHash": "4abdbb2cecd3b584b68886618d39b9d109a4a04ea7cb6bbd6084a658322ad8a2",
+      "titleTr": "Topluluk EnPro Puan Hediyesi",
+      "descriptionTr": "Mağazada Pro Pass, Seri Dondurucu veya Unvan için kullanabileceğin +300 EP.",
+      "rewardType": "EP_BONUS",
+      "proDays": 0,
+      "epAmount": 300,
+      "heartsAmount": 0,
+      "streakFreezeAmount": 0,
+      "validFromEpochMs": 1767225600000,
+      "validUntilEpochMs": 1830297599000
+    }
+  ]
+}

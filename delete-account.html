@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EnPro Ultra — Hesap ve Veri Silme / Account &amp; Data Deletion (v1.5.14)</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #4f46e5;
+      --emerald: #059669;
+      --danger: #dc2626;
+      --danger-bg: #fef2f2;
+      --danger-border: #fecaca;
+      --badge-bg: #fef2f2;
+      --badge-text: #b91c1c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f19;
+        --surface: #111827;
+        --border: #1f2937;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --primary: #818cf8;
+        --emerald: #34d399;
+        --danger: #f87171;
+        --danger-bg: rgba(239, 68, 68, 0.12);
+        --danger-border: rgba(248, 113, 113, 0.35);
+        --badge-bg: rgba(239, 68, 68, 0.14);
+        --badge-text: #f87171;
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+      color: var(--primary);
+    }
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 1.02rem;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .callout {
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 16px 0;
+    }
+    .callout strong {
+      color: var(--danger);
+    }
+    .lang-nav {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .lang-nav a {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88rem;
+      color: var(--emerald);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">EnPro Ultra v1.5.14 • Google Play Hesap ve Veri Silme Politikası / Account Deletion Policy</span>
+      <h1>EnPro Ultra — Hesap ve Veri Silme / Account &amp; Data Deletion</h1>
+      <p>Son Güncelleme / Last Updated: 2026-12-20 (v1.0.5+ temel politika uyumlu) • Paket Kimliği / Package ID: <code>com.enpro.ultra</code> • Canlı URL: <code>https://biliyoruzbiz.github.io/enpro-content/delete-account.html</code></p>
+      <div class="lang-nav">
+        <a href="#tr-delete">🇹🇷 Türkçe Hesap Silme</a>
+        <a href="#en-delete">🇬🇧 English Account Deletion</a>
+        <a href="privacy-policy.html">Gizlilik Politikası / Privacy Policy</a>
+      </div>
+    </header>
+
+    <section id="tr-delete" class="card" lang="tr">
+      <h2>🇹🇷 Türkçe — Hesabınızı ve Bulut Verilerinizi Kalıcı Olarak Silme</h2>
+      <p>
+        <strong>EnPro Ultra — CEFR İngilizce Stüdyosu</strong> (<code>com.enpro.ultra</code>) misafir kullanımını destekler; isteğe bağlı olarak e-posta hesabıyla bulut senkronizasyonu açtıysanız hesabınızı ve buluttaki tüm verilerinizi dilediğiniz zaman hem uygulama içinden anında hem de web/e-posta yoluyla kalıcı olarak silebilirsiniz.
+      </p>
+
+      <h3>1. Uygulama İçinden Anında Silme (Önerilen)</h3>
+      <ol>
+        <li>Android cihazınızda <strong>EnPro Ultra</strong> uygulamasını açın.</li>
+        <li>Alt menüden <strong>Profil &rarr; Hesap &amp; Bulut</strong> ekranına girin.</li>
+        <li>Sayfanın alt bölümündeki <strong>Hesabımı ve Bulut Verilerimi Sil</strong> düğmesine dokunun.</li>
+        <li>İki adımlı güvenlik onayını (<strong>Devam Et &rarr; Evet, Kalıcı Olarak Sil</strong>) tamamlayın.</li>
+      </ol>
+      <p>
+        Onay verildiğinde uygulama sunucuya kimlik doğrulamalı <code>DELETE /v1/auth/account</code> isteği gönderir; hesabınız ve buluttaki tüm kayıtlarınız atomik olarak anında silinir ve tüm oturum yetkileri geçersiz kılınır.
+      </p>
+
+      <h3>2. Uygulamaya Erişemiyorsanız (E-posta ile Silme Talebi)</h3>
+      <p>
+        Uygulamayı kaldırdıysanız veya cihazınıza erişemiyorsanız, hesabınıza kayıtlı e-posta adresinizden aşağıdaki bilgilerle silme talebi gönderebilirsiniz:
+      </p>
+      <ul>
+        <li><strong>Alıcı:</strong> <code>privacy@enpro.app</code></li>
+        <li><strong>Konu:</strong> <code>EnPro Ultra Hesap Silme Talebi (com.enpro.ultra)</code></li>
+        <li><strong>İçerik:</strong> EnPro Ultra'da kullandığınız kayıtlı e-posta adresi ve hesabın kalıcı olarak silinmesini onayladığınız kısa not.</li>
+      </ul>
+
+      <h3>3. Kalıcı Olarak Silinen Veriler</h3>
+      <ul>
+        <li>Kayıtlı e-posta adresiniz, isteğe bağlı Google hesap bağınız ve kullanıcı profili kaydınız (<code>users</code>).</li>
+        <li>Bulutta saklanan birleşik öğrenme ilerlemesi yedeğiniz (<code>progress_snapshots</code>).</li>
+        <li>Hesabınıza bağlı tüm cihaz oturum kayıtlarınız (<code>user_devices</code>) ve tüm aktif yenileme/erişim belirteçleriniz (<code>refresh_tokens</code> anında geçersiz kılınır ve silinir).</li>
+        <li>Bekleyen tek kullanımlık doğrulama kodu özetleri (<code>otp_challenges</code>).</li>
+        <li>Hesabınızla ilişkili davet bağlantıları ve arkadaş bazlı referans ödül kayıtları (<code>referral_links</code>, <code>referral_weekly_ledger</code>); tek seferlik hoş geldin koruma kaydı (<code>device_welcome_claims</code>) ise kullanıcı kimliğinizden tamamen arındırılarak anonimleştirilir.</li>
+      </ul>
+
+      <h3>4. Cihazda Kalan Yerel Veriler ve Google Play İşlemleri</h3>
+      <ul>
+        <li><strong>Cihaz İçi İlerleme:</strong> Uygulama içinden bulut hesabınızı sildiğinizde, yalnızca cihazınızdaki yerel öğrenme verileri isterseniz misafir modunda kalabilir. Yerel verileri de tamamen silmek için <strong>Profil &rarr; Görünüm, Widget &amp; Gizlilik &rarr; Hakkında &rarr; Tüm İlerlemeyi Sıfırla</strong> seçeneğini kullanabilir veya uygulamayı kaldırabilirsiniz.</li>
+        <li><strong>Google Play Abonelikleri (Eski/Varsa):</strong> EnPro Ultra v1.5.14 sürümü %100 ücretsiz ve aboneliksizdir; geçmiş dönemden kalan aktif bir Google Play aboneliğiniz varsa bunu <strong>Google Play Store &rarr; Ödemeler ve abonelikler &rarr; Abonelikler</strong> bölümünden yönetebilirsiniz.</li>
+      </ul>
+
+      <div class="callout">
+        <strong>30 Gün İçinde Kalıcı Silme Taahhüdü:</strong> Uygulama içi silme işlemi anında gerçekleşir. E-posta/web üzerinden iletilen tüm hesap silme talepleri, hesap sahipliğinin doğrulanmasının ardından en geç <strong>30 gün</strong> içinde tüm bulut veritabanlarından ve sistem yedeklerinden kalıcı olarak temizlenir; yasal bir zorunluluk bulunmadıkça hiçbir kişisel veri saklanmaz.
+      </div>
+    </section>
+
+    <section id="en-delete" class="card" lang="en">
+      <h2>🇬🇧 English — How to Permanently Delete Your Account &amp; Cloud Data</h2>
+      <p>
+        <strong>EnPro Ultra — CEFR English Studio</strong> (<code>com.enpro.ultra</code>) supports offline guest use without an account. If you opted in to optional email cloud sync, you can permanently delete your account and all associated cloud data either instantly inside the app or via email request.
+      </p>
+
+      <h3>1. Instant In-App Deletion (Recommended)</h3>
+      <ol>
+        <li>Open <strong>EnPro Ultra</strong> on your Android device.</li>
+        <li>Navigate to <strong>Profile &rarr; Account &amp; Cloud</strong> (<em>Profil &rarr; Hesap &amp; Bulut</em>).</li>
+        <li>Scroll to the bottom and tap <strong>Delete My Account &amp; Cloud Data</strong> (<em>Hesabımı ve Bulut Verilerimi Sil</em>).</li>
+        <li>Complete the 2-step confirmation dialog (<strong>Continue &rarr; Yes, Delete Permanently</strong>).</li>
+      </ol>
+      <p>
+        Upon confirmation, the app issues an authenticated <code>DELETE /v1/auth/account</code> request that atomically erases your account and all cloud sync records immediately and revokes all active session tokens.
+      </p>
+
+      <h3>2. Request Deletion Without App Access (Email Request)</h3>
+      <p>
+        If you have uninstalled the app or no longer have access to your device, send a deletion request from the email address registered with your EnPro Ultra account:
+      </p>
+      <ul>
+        <li><strong>To:</strong> <code>privacy@enpro.app</code></li>
+        <li><strong>Subject:</strong> <code>EnPro Ultra Account Deletion Request (com.enpro.ultra)</code></li>
+        <li><strong>Body:</strong> Include the email address linked to your account and confirm that you request permanent deletion.</li>
+      </ul>
+
+      <h3>3. Data Permanently Deleted</h3>
+      <ul>
+        <li>Your registered email address, optional Google account link, and profile record (<code>users</code>).</li>
+        <li>Your cloud-synced learning progress snapshot (<code>progress_snapshots</code>).</li>
+        <li>All linked device records (<code>user_devices</code>) and active session / rotating refresh tokens (<code>refresh_tokens</code>, immediately revoked and purged).</li>
+        <li>Any pending one-time verification code hashes (<code>otp_challenges</code>).</li>
+        <li>Associated referral links and per-friend referral reward records (<code>referral_links</code>, <code>referral_weekly_ledger</code>); any anti-abuse welcome claim digest (<code>device_welcome_claims</code>) is detached from your user identity and kept only in anonymized form.</li>
+      </ul>
+
+      <h3>4. Locally Retained Data &amp; Google Play Subscriptions</h3>
+      <ul>
+        <li><strong>On-Device Progress:</strong> Deleting your cloud account returns the app to offline guest mode while optionally keeping your on-device study history. To wipe local device data as well, go to <strong>Profile &rarr; Appearance, Widget &amp; Privacy &rarr; About &rarr; Reset All Progress</strong> or uninstall the App.</li>
+        <li><strong>Google Play Subscriptions (Legacy/Optional):</strong> EnPro Ultra v1.5.14 is 100% free with zero active subscription walls; if you hold a prior Google Play subscription, manage or cancel it via <strong>Google Play Store &rarr; Payments &amp; subscriptions &rarr; Subscriptions</strong>.</li>
+      </ul>
+
+      <div class="callout">
+        <strong>30-Day Permanent Deletion Commitment:</strong> In-app deletion takes effect immediately. All web/email account deletion requests are verified and permanently purged from all production databases and backups within a maximum of <strong>30 days</strong>, with zero personal data retained unless strictly required by applicable law.
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 EnPro Ultra CEFR English Studio • v1.5.14 • Package ID: com.enpro.ultra • <a href="privacy-policy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>

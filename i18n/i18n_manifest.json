@@ -1,0 +1,296 @@
+{
+  "localeSchemaVersion": 1,
+  "packs": {
+    "core_builtin_coaches_matrix": {
+      "en_graded": {
+        "entryCount": 88,
+        "localeSchemaVersion": 1,
+        "sha256": "a22e396688831ce2438cfc03b99889e3099ac9bce6eed97e7e8978b3b772e094",
+        "sizeBytes": 14118,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/core_builtin_coaches_matrix.json.gz"
+      }
+    },
+    "core_bundled_packs": {
+      "en_graded": {
+        "entryCount": 259,
+        "localeSchemaVersion": 1,
+        "sha256": "64b81b841b8dc71ee947c1ba0f17fb5a3fd101ad602bdf26b2ba8a5aacd036ee",
+        "sizeBytes": 36399,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/core_bundled_packs.json.gz"
+      }
+    },
+    "core_placement_100": {
+      "en_graded": {
+        "entryCount": 136,
+        "localeSchemaVersion": 1,
+        "sha256": "e18e9589efc17b005b7c442df5906f652717ff897db1da6e914c3c2c81c38737",
+        "sizeBytes": 16145,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/core_placement_100.json.gz"
+      }
+    },
+    "core_seed_curriculum": {
+      "en_graded": {
+        "entryCount": 250,
+        "localeSchemaVersion": 1,
+        "sha256": "ee2b9d8677eb63925ad992d26525ae74eb2576b4e95148cc6e37bb464ea549d6",
+        "sizeBytes": 29648,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/core_seed_curriculum.json.gz"
+      }
+    },
+    "core_seed_exercises": {
+      "en_graded": {
+        "entryCount": 178,
+        "localeSchemaVersion": 1,
+        "sha256": "60ddfebc09947f87ab3424650d848d7c25b42b77f03966e899072631c9c180b3",
+        "sizeBytes": 26204,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/core_seed_exercises.json.gz"
+      }
+    },
+    "v3_daily_tech_studio": {
+      "en_graded": {
+        "entryCount": 35,
+        "localeSchemaVersion": 1,
+        "sha256": "28d51482244d84c5d15c0f785bd464c77dcca57b04d18249b3b1df6ae1da4ede",
+        "sizeBytes": 5159,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v3_daily_tech_studio.json.gz"
+      }
+    },
+    "v3_yds_pro_bootcamp": {
+      "en_graded": {
+        "entryCount": 23,
+        "localeSchemaVersion": 1,
+        "sha256": "d620d0c77169915a910e0b084246f7973016d642ca27669d7c6a9f7a7662d1c1",
+        "sizeBytes": 3506,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v3_yds_pro_bootcamp.json.gz"
+      }
+    },
+    "v4_a1_reels_100": {
+      "en_graded": {
+        "entryCount": 300,
+        "localeSchemaVersion": 1,
+        "sha256": "44791186c4c2b830b7dee658f52976267a4869f29552e99dd01416d892711ce2",
+        "sizeBytes": 27973,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_a1_reels_100.json.gz"
+      }
+    },
+    "v4_a1_starter_journey": {
+      "en_graded": {
+        "entryCount": 367,
+        "localeSchemaVersion": 1,
+        "sha256": "785181d8fb33afce44738cb46825f042a7856c560e8610b270c6e72506072959",
+        "sizeBytes": 51350,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_a1_starter_journey.json.gz"
+      }
+    },
+    "v4_a1_vocab_400": {
+      "en_graded": {
+        "entryCount": 400,
+        "localeSchemaVersion": 1,
+        "sha256": "a8f6f6b3cb5e3a3477b70f0cd38ce04a33e54326a24c1f9f5609989b4aacf08a",
+        "sizeBytes": 55869,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_a1_vocab_400.json.gz"
+      }
+    },
+    "v4_a2_everyday_fluency": {
+      "en_graded": {
+        "entryCount": 371,
+        "localeSchemaVersion": 1,
+        "sha256": "9d70baff005c3e821436bcf52c11bd9bfddd9b45608be6f205526de1f0b204c1",
+        "sizeBytes": 53423,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_a2_everyday_fluency.json.gz"
+      }
+    },
+    "v4_a2_reels_100": {
+      "en_graded": {
+        "entryCount": 300,
+        "localeSchemaVersion": 1,
+        "sha256": "05433f1dec3284347a342a549b17f462e0401ed15886982c70c00f52fecf864a",
+        "sizeBytes": 28020,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_a2_reels_100.json.gz"
+      }
+    },
+    "v4_a2_vocab_400": {
+      "en_graded": {
+        "entryCount": 400,
+        "localeSchemaVersion": 1,
+        "sha256": "b2f4460afad1399d2b38d47d02df70476ebc438115032247cd9d5b79f3d46d4c",
+        "sizeBytes": 56317,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_a2_vocab_400.json.gz"
+      }
+    },
+    "v4_b1_reels_100": {
+      "en_graded": {
+        "entryCount": 300,
+        "localeSchemaVersion": 1,
+        "sha256": "ed4b89125397459b72b58b6281044a5f15b949fea139f74372fef511cf50e253",
+        "sizeBytes": 27275,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_b1_reels_100.json.gz"
+      }
+    },
+    "v4_b1_vocab_400": {
+      "en_graded": {
+        "entryCount": 400,
+        "localeSchemaVersion": 1,
+        "sha256": "64486f686cdf498c7373d7f9e5eb9fe12d3d3c6f307f44d3ce9b6bb0e0d0e271",
+        "sizeBytes": 55589,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_b1_vocab_400.json.gz"
+      }
+    },
+    "v4_b1_work_and_travel": {
+      "en_graded": {
+        "entryCount": 379,
+        "localeSchemaVersion": 1,
+        "sha256": "bba6f024570e1dc3f8ab0f680d144200e91636249b1c483db2265f75d85d0ac7",
+        "sizeBytes": 52444,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_b1_work_and_travel.json.gz"
+      }
+    },
+    "v4_b2_global_perspectives": {
+      "en_graded": {
+        "entryCount": 387,
+        "localeSchemaVersion": 1,
+        "sha256": "6fd1805438cc93431b04ee009b152b5e69548619c9a87900d7407198db20b746",
+        "sizeBytes": 53111,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_b2_global_perspectives.json.gz"
+      }
+    },
+    "v4_b2_reels_100": {
+      "en_graded": {
+        "entryCount": 300,
+        "localeSchemaVersion": 1,
+        "sha256": "ff7164eac7d8e5f8dfd1ae4c6439eeace8c2a33a9bf52744ebc0534bfc07c3d9",
+        "sizeBytes": 30397,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_b2_reels_100.json.gz"
+      }
+    },
+    "v4_b2_vocab_400": {
+      "en_graded": {
+        "entryCount": 400,
+        "localeSchemaVersion": 1,
+        "sha256": "6010afba5921bd53d451e5cf9ce46be3d4ab6d41440d7d70245b76fb3735a4b0",
+        "sizeBytes": 71343,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_b2_vocab_400.json.gz"
+      }
+    },
+    "v4_c1_executive_mastery": {
+      "en_graded": {
+        "entryCount": 387,
+        "localeSchemaVersion": 1,
+        "sha256": "34a03f9a462b1fc7f0c4afef01de995e44aa8703d70aaa047ffe4304b3ddc81f",
+        "sizeBytes": 53661,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_c1_executive_mastery.json.gz"
+      }
+    },
+    "v4_c1_reels_100": {
+      "en_graded": {
+        "entryCount": 300,
+        "localeSchemaVersion": 1,
+        "sha256": "1108d8bf6f5b0eb53e813f98ee799bae13dac4ae44f1bcee0f2e6a0670c0e3b2",
+        "sizeBytes": 28493,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_c1_reels_100.json.gz"
+      }
+    },
+    "v4_c1_vocab_400": {
+      "en_graded": {
+        "entryCount": 400,
+        "localeSchemaVersion": 1,
+        "sha256": "88d34c68bad26930b48e7fdb29c15341c479664b93af88da3efc390af8544337",
+        "sizeBytes": 70430,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_c1_vocab_400.json.gz"
+      }
+    },
+    "v4_c2_academic_rhetoric": {
+      "en_graded": {
+        "entryCount": 389,
+        "localeSchemaVersion": 1,
+        "sha256": "b1a286bd4ad4134f8323a10540914ae92b21e47c4e5e66a308ba460ce1298184",
+        "sizeBytes": 58341,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_c2_academic_rhetoric.json.gz"
+      }
+    },
+    "v4_c2_reels_100": {
+      "en_graded": {
+        "entryCount": 300,
+        "localeSchemaVersion": 1,
+        "sha256": "4dd3a755f26807fe88e3f82ac4e7b21c581932c7487af0d5cc7356c4e0fde87d",
+        "sizeBytes": 31128,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_c2_reels_100.json.gz"
+      }
+    },
+    "v4_c2_vocab_400": {
+      "en_graded": {
+        "entryCount": 400,
+        "localeSchemaVersion": 1,
+        "sha256": "79886db6539da0bebf220056b6bac38c94482883fd6849604c464e2d22cbe9af",
+        "sizeBytes": 63821,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_c2_vocab_400.json.gz"
+      }
+    },
+    "v4_core_audio": {
+      "en_graded": {
+        "entryCount": 2,
+        "localeSchemaVersion": 1,
+        "sha256": "e3f38f6ae80b7d4c0f1bc42ddd3aa49ec36c4819239d4300b26e42ced21bcb12",
+        "sizeBytes": 647,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_core_audio.json.gz"
+      }
+    },
+    "v4_core_studio_audio": {
+      "en_graded": {
+        "entryCount": 3,
+        "localeSchemaVersion": 1,
+        "sha256": "b873197120199529e2a1830a815e4bdadac8200bf2fd0b46644f320610bb48d0",
+        "sizeBytes": 958,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_core_studio_audio.json.gz"
+      }
+    },
+    "v4_exams_yds_ielts_master": {
+      "en_graded": {
+        "entryCount": 138,
+        "localeSchemaVersion": 1,
+        "sha256": "c6adda14b0032794740b6746dc987bbfe8af64d91eda30baff14d793194eb09c",
+        "sizeBytes": 23337,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_exams_yds_ielts_master.json.gz"
+      }
+    },
+    "v4_pro_business_executive": {
+      "en_graded": {
+        "entryCount": 131,
+        "localeSchemaVersion": 1,
+        "sha256": "3b4a1b4f093a66b9a710f21605116fd991adf923fbc412faf3d0d037cac46191",
+        "sizeBytes": 19155,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_pro_business_executive.json.gz"
+      }
+    },
+    "v4_pro_idioms_phrasal_master": {
+      "en_graded": {
+        "entryCount": 131,
+        "localeSchemaVersion": 1,
+        "sha256": "08771add2909d712fa18e15ca732a6214c6d0849d5e615df617ac9062222b1d8",
+        "sizeBytes": 18378,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_pro_idioms_phrasal_master.json.gz"
+      }
+    },
+    "v4_pro_ielts_speaking_writing": {
+      "en_graded": {
+        "entryCount": 136,
+        "localeSchemaVersion": 1,
+        "sha256": "92826b6ecc0c2f7d50cc1b78b9a8b75af9406641b5116837b228aca0038ae6e8",
+        "sizeBytes": 20637,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_pro_ielts_speaking_writing.json.gz"
+      }
+    },
+    "v4_pro_travel_survival": {
+      "en_graded": {
+        "entryCount": 131,
+        "localeSchemaVersion": 1,
+        "sha256": "ce8d4b03e1a1286aa4de42725c35f3abd5718f6bcdcda26af51fe5242b31020b",
+        "sizeBytes": 22301,
+        "url": "https://biliyoruzbiz.github.io/enpro-content/i18n/en_graded/v4_pro_travel_survival.json.gz"
+      }
+    }
+  },
+  "totalCompressedBytes": 1105577,
+  "totalFiles": 32,
+  "uiOverlays": {}
+}
